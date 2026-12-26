@@ -15,7 +15,7 @@ http://217.117.29.109/boz/boztv.php/super_star4/.m3u8
 #EXTINF:-1 tvg-id="3"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR5.png"group-title="1_MEDYA", SÜPER STAR5 BOZLAK 
 http://217.117.29.109/boz/boztv.php/super_star5/.m3u8
 
-#EXTINF:-1 tvg-id="3"tvg-logo="https://i.zemmedya.com/YodPzHl0.png"group-title="1_MEDYA",EGEMENLİK MİLETİN (EM) TV
+#EXTINF:-1 tvg-id="3"tvg-logo="https://github.com/teber3201-hub/iptv_pay/blob/main/EM_TV.png"group-title="1_MEDYA",EGEMENLİK MİLETİN (EM) TV
 http://217.117.29.109/egemenli-k-mi-lleti-n-tv/stream.m3u8
 
 #EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://i.zemmedya.com/7OZehBAH.gif"group-title="1_MEDYA",TBRT 
