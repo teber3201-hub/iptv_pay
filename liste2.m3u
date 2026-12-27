@@ -1,28 +1,32 @@
 #EXTM3U
 
 #EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR1.png"group-title="1_MEDYA",SÜPER STAR1
-http://217.117.29.109/boz/boztv.php/super_star1/.m3u8
+http://217.117.29.109/super_star1.m3u8
 
 #EXTINF:-1 tvg-id="3"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR2.png"group-title="1_MEDYA",SÜPER STAR2
-http://217.117.29.109/boz/boztv.php/super_star2/.m3u8
+http://217.117.29.109/super_star2/.m3u8
 
 #EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR3.png"group-title="1_MEDYA",SÜPER STAR3
-http://217.117.29.109/boz/boztv.php/super_star3/.m3u8
+http://217.117.29.109/super_star3/.m3u8
 
 #EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR4.png"group-title="1_MEDYA",SÜPER STAR4
-http://217.117.29.109/boz/boztv.php/super_star4/.m3u8
+http://217.117.29.109/super_star4/.m3u8
 
 #EXTINF:-1 tvg-id="3"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR5.png"group-title="1_MEDYA", SÜPER STAR5 BOZLAK 
-http://217.117.29.109/boz/boztv.php/super_star5/.m3u8
+http://217.117.29.109/super_star5/.m3u8
 
 #EXTINF:-1 tvg-id="3"tvg-logo="https://github.com/teber3201-hub/iptv_pay/blob/main/EM_TV.png"group-title="1_MEDYA",EGEMENLİK MİLETİN (EM) TV
 http://217.117.29.109/egemenli-k-mi-lleti-n-tv/stream.m3u8
 
 #EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://i.zemmedya.com/7OZehBAH.gif"group-title="1_MEDYA",TBRT 
-http://217.117.29.109/boz/boztv.php/tbrt/.m3u8
+http://217.117.29.109/tbrt/.m3u8
 
 #EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://i.zemmedya.com/bXtm6XSg.gif"group-title="1_MEDYA",HÇRT
-http://217.117.29.109/boz/boztv.php/tele19/.m3u8
+http://217.117.29.109/tele19/.m3u8
+
+#EXTINF:-1 tvg-logo="https://" group-title="YSM_MEDYA",YENİ SİNEMA MAKER TV1
+http://217.117.29.109/ysmtv1.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://ia601503.us.archive.org/24/items/BELEŞ-logo/yans%C4%B1ma%20nostalji.png" group-title="1",YANSIMA NOSTALJİ TV 
 https://catcast.ismailturret.workers.dev/54233.m3u8
