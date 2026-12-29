@@ -12,6 +12,9 @@ https://183.giatvcdn.com/ssh101/ssh101/super_star3/playlist.m3u8
 #EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR4.png"group-title="1_MEDYA",SÜPER STAR4
 https://183.giatvcdn.com/ssh101/ssh101/super_star4/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://ia903105.us.archive.org/28/items/trliste/CINEMAX_TV.png" group-title="1_MEDYA",CINE MAX TV
+https://183.giatvcdn.com/ssh101/ssh101/cinemax_tv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://i.zemmedya.com/9Pjv1SqT.png"group-title="1_MEDYA",(EM) EGEMENLİK MİLETİN TV
 https://183.giatvcdn.com/ssh101/ssh101/egemenlik_milletin_tv/playlist.m3u8
 
