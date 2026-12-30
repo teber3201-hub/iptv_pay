@@ -1,24 +1,24 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR1.png"group-title="1_MEDYA",SÜPER STAR1
+#EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia601601.us.archive.org/22/items/hcrt_20261229/SUPER_STAR1.png"group-title="1_MEDYA",SÜPER STAR1
 https://183.giatvcdn.com/ssh101/ssh101/super_star1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="3"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR2.png"group-title="1_MEDYA",SÜPER STAR2
+#EXTINF:-1 tvg-id="3"tvg-logo="https://ia601601.us.archive.org/22/items/hcrt_20261229/SUPER_STAR2.png"group-title="1_MEDYA",SÜPER STAR2
 https://183.giatvcdn.com/ssh101/ssh101/super_star2/playlist.m3u8
 
-#EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR3.png"group-title="1_MEDYA",SÜPER STAR3
+#EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia601601.us.archive.org/22/items/hcrt_20261229/SUPER_STAR3.png"group-title="1_MEDYA",SÜPER STAR3
 https://183.giatvcdn.com/ssh101/ssh101/super_star3/playlist.m3u8
 
-#EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR4.png"group-title="1_MEDYA",SÜPER STAR4
+#EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia601601.us.archive.org/22/items/hcrt_20261229/SUPER_STAR4.png"group-title="1_MEDYA",SÜPER STAR4
 https://183.giatvcdn.com/ssh101/ssh101/super_star4/playlist.m3u8
 
 #EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/CINEMAX_TV.png"group-title="1_MEDYA",CINE MAX TV
 https://183.giatvcdn.com/ssh101/ssh101/cinemax_tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://i.zemmedya.com/9Pjv1SqT.png"group-title="1_MEDYA",(EM) EGEMENLİK MİLETİN TV
+#EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia601601.us.archive.org/22/items/hcrt_20261229/EM_TV.png"group-title="1_MEDYA",EMTV
 https://183.giatvcdn.com/ssh101/ssh101/egemenlik_milletin_tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://i.zemmedya.com/bXtm6XSg.gif"group-title="1_MEDYA",HÇRT
+#EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia601601.us.archive.org/22/items/hcrt_20261229/HCRT.gif"group-title="1_MEDYA",HÇRT
 https://183.giatvcdn.com/ssh101/ssh101/hcrt_tv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://" group-title="YSM_MEDYA",YENİ SİNEMA MAKER TV1
