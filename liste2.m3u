@@ -21,6 +21,9 @@ https://183.giatvcdn.com/ssh101/ssh101/egemenlik_milletin_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia601601.us.archive.org/22/items/hcrt_20261229/HCRT.gif"group-title="1_MEDYA",HÇRT
 https://183.giatvcdn.com/ssh101/ssh101/hcrt_tv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia601601.us.archive.org/22/items/hcrt_20261229/TEBER_TV.gif"group-title="1_MEDYA",TEBER_TV
+https://183.giatvcdn.com/ssh101/ssh101/teber_tv/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://" group-title="YSM_MEDYA",YENİ SİNEMA MAKER TV1
 https://183.giatvcdn.com/ssh101/ssh101/ysmtv1/playlist.m3u8
 
